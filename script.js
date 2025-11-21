@@ -8,8 +8,8 @@ document.addEventListener('DOMContentLoaded', function() {
             // 현재 설정된 언어에 따라 다른 메시지를 표시
             const currentLang = document.querySelector('.lang-btn.active').dataset.lang;
             const message = (currentLang === 'ko')
-                ? '문의: jjstudio@jjstudio.kr'
-                : 'Contact: jjstudio@jjstudio.kr';
+                ? '문의: jjstudio@jjstudio.io.kr'
+                : 'Contact: jjstudio@jjstudio.io.kr';
             alert(message);
         });
     }
